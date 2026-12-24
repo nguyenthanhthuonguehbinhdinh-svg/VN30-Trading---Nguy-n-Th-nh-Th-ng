@@ -453,8 +453,16 @@
    "invested": 0,
    "n_pos": 0,
    "vnindex": 1605.59
+  },
+  {
+   "date": "2026-12-24",
+   "nav": 100000000,
+   "cash": 100000000,
+   "invested": 0,
+   "n_pos": 0,
+   "vnindex": 1571.11
   }
  ],
  "events": [],
- "last_date": "2026-12-23"
+ "last_date": "2026-12-24"
 }
